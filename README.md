@@ -98,8 +98,6 @@ httpd.serve_forever()
 ## OUTPUT:
 <img width="272" height="232" alt="web 1-1" src="https://github.com/user-attachments/assets/178c1a4a-9b5b-44fb-b95b-ba85d5078ac3" />
 
-<img width="1280" height="720" alt="WhatsApp Image 2026-12-09 at 9 20 41 PM" src="https://github.com/user-attachments/assets/dd54bbf9-6c8f-497f-9db9-502e17a621e7" />
-
 
 ## RESULT:
 The program for implementing simple webserver is executed successfully.
