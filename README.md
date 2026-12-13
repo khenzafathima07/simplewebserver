@@ -97,6 +97,7 @@ httpd.serve_forever()
 
 ## OUTPUT:
 <img width="272" height="232" alt="web 1-1" src="https://github.com/user-attachments/assets/178c1a4a-9b5b-44fb-b95b-ba85d5078ac3" />
+<img width="1193" height="347" alt="Screenshot 2026-12-13 204849" src="https://github.com/user-attachments/assets/fc3903e2-1ffe-4d32-8218-574a1f81d53a" />
 
 
 ## RESULT:
